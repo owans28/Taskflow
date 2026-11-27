@@ -1,8 +1,7 @@
 
 export default function Header() {
   return (
-    <header className="flex items-center justify-between border-b border-slate-200 bg-white px-8 py-5">
-
+<header className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 bg-white px-4 sm:px-8 py-5">
       <div>
         <h2 className="text-2xl font-bold text-slate-900">
           Dashboard

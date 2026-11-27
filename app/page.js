@@ -96,15 +96,14 @@ export default function Home() {
 
   return (
 
-    <main className="flex min-h-screen bg-slate-100">
-
+    <main className="flex min-h-screen w-full bg-slate-100">
       <Sidebar />
 
-      <section className="flex-1">
+      <section className="flex-1 min-w-0 w-full">
 
         <Header />
 
-        <div className="p-8">
+        <div className="p-4 sm:p-6 lg:p-8">
 
           <h2 className="text-2xl font-bold text-slate-900 mb-2">
             Your Workspace
