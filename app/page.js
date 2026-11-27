@@ -96,11 +96,9 @@ export default function Home() {
 
   return (
 
-    <main className="flex min-h-screen w-full bg-slate-100">
-      <Sidebar />
+<main className="flex flex-col md:flex-row min-h-screen w-full bg-slate-100">      <Sidebar />
 
-      <section className="flex-1 min-w-0 w-full">
-
+<section className="flex-1 min-w-0 w-full">
         <Header />
 
         <div className="p-4 sm:p-6 lg:p-8">

@@ -13,7 +13,7 @@ export default function StatsCards({ tasks }) {
   const pendingTasks = totalTasks - completedTasks;
 
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+   <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
 
       {/* Total Tasks */}
       <div className="bg-white p-6 rounded-xl shadow-sm">
